@@ -138,3 +138,44 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 @media (max-width:1100px){.grid-2{grid-template-columns:1fr}.grid-3{grid-template-columns:1fr 1fr}.grid-4{grid-template-columns:1fr 1fr}.pricing-grid{grid-template-columns:1fr}.timeline{grid-template-columns:1fr 1fr}.footer{grid-template-columns:1fr 1fr}}
 @media (max-width:760px){.page-wrap{padding:0 16px}.nav-inner{height:auto;align-items:flex-start;flex-direction:column;padding:10px 0}.brand{min-height:44px;gap:10px}.brand-mark{width:42px;height:42px}.brand-word{font-size:26px}.brand-mark-footer{width:32px;height:32px}.brand-word-footer{font-size:22px}.nav-links{width:100%}.hero{padding-top:40px}.page-sub{font-size:16px}.grid-3,.grid-4,.timeline,.footer{grid-template-columns:1fr}}
+
+/* Mobile alignment + button fix patch */
+@media (max-width:760px){
+  .page-wrap{padding:0 16px}
+  .nav-inner{height:auto;align-items:stretch;flex-direction:column;gap:12px;padding:12px 0}
+  .brand{min-height:44px;gap:10px;align-self:flex-start}
+  .brand-mark{width:42px;height:42px}
+  .brand-word{font-size:26px}
+  .brand-mark-footer{width:32px;height:32px}
+  .brand-word-footer{font-size:22px}
+
+  .nav-links{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .nav-links a{text-align:center;padding:10px 8px}
+  .nav-cta{width:100%;text-align:center;display:inline-flex;justify-content:center}
+
+  .hero{padding-top:40px}
+  .page-title{font-size:clamp(30px,9vw,42px)}
+  .page-sub{font-size:16px}
+  .section-head{flex-direction:column;align-items:flex-start}
+
+  .grid-3,.grid-4,.timeline,.footer,.stat-row{grid-template-columns:1fr}
+  .visual-top{flex-wrap:wrap;gap:8px}
+
+  .card{padding:16px}
+  .price-card{min-height:0;padding:18px}
+  .price-amt{font-size:52px}
+  .price-btn{width:100%;min-height:46px}
+
+  .tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .tab-btn{width:100%}
+  .faq-q{font-size:18px;line-height:1.25}
+}
+
+@media (max-width:520px){
+  .brand-word{font-size:23px}
+  .nav-links{grid-template-columns:1fr}
+  .page-title{font-size:clamp(28px,10vw,36px)}
+  .eyebrow{letter-spacing:.1em}
+  .price-amt{font-size:46px}
+  .footer{gap:12px}
+}
