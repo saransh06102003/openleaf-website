@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Openleaf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500&family=General+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/site.css">
+</head>
+<body>
+<header class="top-nav"><div class="page-wrap nav-inner"><a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true"></span><span class="brand-word">OpenLeaf</span></a><nav class="nav-links"><a href="./index.html">Home</a><a href="./product.html">Product</a><a href="./pricing.html">Pricing</a><a href="./case-study.html">Case Study</a><a href="./about.html">About</a><a class="active" href="./contact.html">Contact</a></nav><a class="nav-cta" href="./contact.html">Book Demo</a></div></header>
+
+<main class="page-wrap">
+  <section class="hero">
+    <div class="eyebrow">Contact</div>
+    <h1 class="page-title">Let’s map your portfolio and <em>run a guided demo</em></h1>
+    <p class="page-sub">Tell us your portfolio size, asset mix, and current pain points. We’ll tailor the walkthrough around your operations reality.</p>
+  </section>
+
+  <section class="section grid-2">
+    <article class="card">
+      <div class="meta">Demo Request</div>
+      <form class="form" action="https://formspree.io/f/xkovqnjo" method="POST" data-ajax-form>
+        <div class="field"><label for="name">Full Name</label><input id="name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="email">Work Email</label><input id="email" type="email" name="email" autocomplete="email" required></div>
+        <div class="field"><label for="portfolio_size">Portfolio Size</label><select id="portfolio_size" name="portfolio_size"><option>Under 10 MW</option><option>10–50 MW</option><option>50–200 MW</option><option>200 MW+</option></select></div>
+        <div class="field"><label for="asset_types">Asset Types</label><select id="asset_types" name="asset_types"><option>Solar</option><option>Wind</option><option>Hybrid</option><option>Mixed including battery</option></select></div>
+        <div class="field"><label for="message">What do you want to solve?</label><textarea id="message" name="message" placeholder="Variance visibility, leakage prioritization, reporting cycle, etc."></textarea></div>
+        <button class="form-btn" type="submit">Send Request</button>
+        <p class="form-status" data-form-status aria-live="polite"></p>
+      </form>
+    </article>
+
+    <article class="card">
+      <div class="meta">Other ways to connect</div>
+      <h3>Fast scheduling options</h3>
+      <div class="feature-list">
+        <div class="feature"><b>Calendly</b><span><a href="https://calendly.com/ecopulse/30min" target="_blank" rel="noopener" style="color:var(--accent)">Book 30-min slot</a></span></div>
+        <div class="feature"><b>Email</b><span><a href="mailto:hello@ecopulse.ai" style="color:var(--accent)">hello@ecopulse.ai</a></span></div>
+        <div class="feature"><b>Sales</b><span><a href="mailto:sales@ecopulse.ai" style="color:var(--accent)">sales@ecopulse.ai</a></span></div>
+      </div>
+
+      <div class="visual-frame" style="margin-top:12px">
+        <div class="visual-top"><div class="visual-title">Typical onboarding path</div><div class="live-pill">4 steps</div></div>
+        <div class="visual-body">
+          <div class="timeline">
+            <div class="time"><h4>Step 1</h4><p>Discovery call</p></div>
+            <div class="time"><h4>Step 2</h4><p>Data mapping</p></div>
+            <div class="time"><h4>Step 3</h4><p>Pilot setup</p></div>
+            <div class="time"><h4>Step 4</h4><p>Executive review</p></div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+
+  <!-- EXPANDED_CONTACT_DETAILS -->
+  <section class="section grid-2">
+    <article class="card">
+      <div class="meta">What your demo includes</div>
+      <h3>Practical agenda for first call</h3>
+      <div class="timeline" style="margin-top:12px">
+        <div class="time"><h4>Context</h4><p>Asset mix, operating model, and current reporting workflow.</p></div>
+        <div class="time"><h4>Walkthrough</h4><p>Live variance, leakage, and report workflow based on your priorities.</p></div>
+        <div class="time"><h4>Pilot scope</h4><p>Define coverage, cadence, owners, and expected pilot outcomes.</p></div>
+        <div class="time"><h4>Next steps</h4><p>Timeline, onboarding checklist, and success criteria alignment.</p></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="meta">Preparation checklist</div>
+      <h3>Bring these for a faster decision</h3>
+      <div class="feature-list" style="margin-top:12px">
+        <div class="feature"><b>Recent sample logs</b><span>Expected versus actual generation entries for one representative period.</span></div>
+        <div class="feature"><b>Tariff context</b><span>Commercial assumptions used to quantify variance impact.</span></div>
+        <div class="feature"><b>Review stakeholders</b><span>Operations and leadership users who will consume the report output.</span></div>
+      </div>
+    </article>
+  </section>
+
+  <footer class="footer">
+    <div><div class="brand brand-footer"><span class="brand-mark brand-mark-footer" aria-hidden="true"></span><span class="brand-word brand-word-footer">OpenLeaf</span></div><p class="lead" style="margin-top:10px">We respond to demo requests within one business day.</p></div>
+    <div><h4>Platform</h4><ul><li><a href="./product.html">Product</a></li><li><a href="./pricing.html">Pricing</a></li><li><a href="./case-study.html">Case Study</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="./about.html">About</a></li><li><a href="./contact.html">Contact</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="./security.html">Security</a></li><li><a href="./privacy.html">Privacy</a></li><li><a href="./terms.html">Terms</a></li></ul></div>
+    <div class="copy">© 2026 Openleaf · Contact page</div>
+  </footer>
+</main>
+<script src="./assets/site.js"></script>
+</body>
+</html>

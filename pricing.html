@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing | Openleaf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500&family=General+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/site.css">
+</head>
+<body>
+<header class="top-nav"><div class="page-wrap nav-inner"><a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true"></span><span class="brand-word">OpenLeaf</span></a><nav class="nav-links"><a href="./index.html">Home</a><a href="./product.html">Product</a><a class="active" href="./pricing.html">Pricing</a><a href="./case-study.html">Case Study</a><a href="./about.html">About</a><a href="./contact.html">Contact</a></nav><a class="nav-cta" href="./contact.html">Book Demo</a></div></header>
+
+<main class="page-wrap">
+  <section class="hero">
+    <div class="eyebrow">Pricing</div>
+    <h1 class="page-title">Plans built for every <em>portfolio stage</em></h1>
+    <p class="page-sub">Start with guided pilot onboarding, then scale based on asset volume, operational complexity, and reporting maturity.</p>
+  </section>
+
+  <section class="section pricing-grid">
+    <article class="price-card">
+      <div class="price-tier">Starter</div>
+      <div class="price-amt">Rs 4,999</div>
+      <p class="price-desc">For independent analysts and smaller teams formalizing baseline workflows.</p>
+      <ul class="price-list">
+        <li>Up to 5 assets monitored</li>
+        <li>Single-entry operations log</li>
+        <li>3 AI reports per month</li>
+        <li>Email anomaly notifications</li>
+      </ul>
+      <button class="price-btn" onclick="location.href='./contact.html'">Book Demo</button>
+    </article>
+
+    <article class="price-card pop">
+      <div class="pop-tag">Most Popular</div>
+      <div class="price-tier">Professional</div>
+      <div class="price-amt">Rs 14,999</div>
+      <p class="price-desc">For mixed renewable portfolios requiring continuous variance intelligence and faster reporting.</p>
+      <ul class="price-list">
+        <li>Up to 50 assets</li>
+        <li>CSV bulk upload support</li>
+        <li>Unlimited AI report generation</li>
+        <li>Real-time alert prioritization</li>
+      </ul>
+      <button class="price-btn" onclick="location.href='./contact.html'">Book Demo</button>
+    </article>
+
+    <article class="price-card">
+      <div class="price-tier">Enterprise</div>
+      <div class="price-amt" style="font-size:46px;padding-top:10px">Custom</div>
+      <p class="price-desc">For large IPPs and enterprise asset operators with integration and governance requirements.</p>
+      <ul class="price-list">
+        <li>Unlimited assets and sites</li>
+        <li>API and integration support</li>
+        <li>Dedicated onboarding and support</li>
+        <li>Custom reporting workflows</li>
+      </ul>
+      <button class="price-btn" onclick="location.href='./contact.html'">Book Demo</button>
+    </article>
+  </section>
+
+  <section class="section grid-2">
+    <article class="card" data-tabs>
+      <div class="meta">Plan Comparison</div>
+      <h3>What changes as you scale</h3>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab-btn="data">Data</button>
+        <button class="tab-btn" data-tab-btn="reports">Reports</button>
+        <button class="tab-btn" data-tab-btn="support">Support</button>
+      </div>
+      <div class="tab-panel active" data-tab-panel="data">
+        <div class="feature-list">
+          <div class="feature"><b>Starter:</b><span>Manual and single-entry logs.</span></div>
+          <div class="feature"><b>Professional:</b><span>Bulk CSV ingestion and richer tracking.</span></div>
+          <div class="feature"><b>Enterprise:</b><span>Custom ingestion and integrations.</span></div>
+        </div>
+      </div>
+      <div class="tab-panel" data-tab-panel="reports">
+        <div class="feature-list">
+          <div class="feature"><b>Starter:</b><span>Limited monthly executive reports.</span></div>
+          <div class="feature"><b>Professional:</b><span>Unlimited report generation workflow.</span></div>
+          <div class="feature"><b>Enterprise:</b><span>Custom report structure and branding.</span></div>
+        </div>
+      </div>
+      <div class="tab-panel" data-tab-panel="support">
+        <div class="feature-list">
+          <div class="feature"><b>Starter:</b><span>Standard support.</span></div>
+          <div class="feature"><b>Professional:</b><span>Priority operational support.</span></div>
+          <div class="feature"><b>Enterprise:</b><span>Dedicated success and onboarding.</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="visual-frame">
+      <div class="visual-top"><div class="visual-title">Illustrative Monthly Opportunity</div><div class="live-pill">Estimator</div></div>
+      <div class="visual-body">
+        <div class="bars" id="est-bars">
+          <div class="bar" style="height:38%"></div><div class="bar" style="height:52%"></div><div class="bar" style="height:43%"></div>
+          <div class="bar alt" style="height:61%"></div><div class="bar" style="height:48%"></div><div class="bar alt" style="height:72%"></div>
+        </div>
+        <div class="feature-list" style="margin-top:12px">
+          <div class="feature"><b>Capacity (MW)</b><span><input id="mw" type="range" min="10" max="250" value="72" style="width:100%"></span></div>
+          <div class="feature"><b>Tariff (Rs/kWh)</b><span><input id="tariff" type="range" min="3" max="8" step="0.1" value="5.2" style="width:100%"></span></div>
+          <div class="feature"><b>Estimated monthly recoverable</b><span id="est-val">Rs 0</span></div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="section card soft">
+    <div class="meta">What happens next</div>
+    <div class="timeline" style="margin-top:8px">
+      <div class="time"><h4>1. Discovery</h4><p>20-minute business and portfolio context call.</p></div>
+      <div class="time"><h4>2. Mapping</h4><p>Sample data mapping and pilot scope definition.</p></div>
+      <div class="time"><h4>3. Activation</h4><p>Pilot workspace setup and first data run.</p></div>
+      <div class="time"><h4>4. Review</h4><p>First executive report and rollout recommendation.</p></div>
+    </div>
+  </section>
+
+
+  <!-- EXPANDED_PRICING_DETAILS -->
+  <section class="section grid-2">
+    <article class="card">
+      <div class="meta">Detailed inclusion matrix</div>
+      <h3>Feature depth by plan</h3>
+      <div class="feature-list" style="margin-top:12px">
+        <div class="feature"><b>Starter</b><span>Ideal for initial governance: manual logs, focused anomaly review, and monthly reporting rhythm.</span></div>
+        <div class="feature"><b>Professional</b><span>Built for active portfolios: bulk uploads, continuous tracking, and high-frequency report generation.</span></div>
+        <div class="feature"><b>Enterprise</b><span>Designed for scale: integration paths, workflow customization, and dedicated implementation support.</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="meta">Commercial clarity</div>
+      <h3>How billing and onboarding work</h3>
+      <div class="timeline" style="margin-top:12px">
+        <div class="time"><h4>Step 1</h4><p>Discovery call to align scope, users, and asset coverage.</p></div>
+        <div class="time"><h4>Step 2</h4><p>Plan recommendation based on complexity, not just number of assets.</p></div>
+        <div class="time"><h4>Step 3</h4><p>Pilot onboarding with measurable review checkpoints.</p></div>
+        <div class="time"><h4>Step 4</h4><p>Scale decision after pilot outcomes and team adoption signal.</p></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="section card soft">
+    <div class="meta">Pricing FAQ</div>
+    <div class="faq">
+      <div class="faq-item"><button class="faq-q">Can we start monthly and move to enterprise later?<span>+</span></button><div class="faq-a"><p>Yes. Most customers start with pilot-friendly plans and move to broader contracts after workflow stabilization.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Do plans include setup support?<span>+</span></button><div class="faq-a"><p>Yes. Every plan includes guided onboarding, with depth increasing by plan tier.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Can we customize reporting structure?<span>+</span></button><div class="faq-a"><p>Yes. Professional and Enterprise plans support richer customization for leadership reporting needs.</p></div></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div><div class="brand brand-footer"><span class="brand-mark brand-mark-footer" aria-hidden="true"></span><span class="brand-word brand-word-footer">OpenLeaf</span></div><p class="lead" style="margin-top:10px">Transparent pricing with guided onboarding.</p></div>
+    <div><h4>Platform</h4><ul><li><a href="./product.html">Product</a></li><li><a href="./pricing.html">Pricing</a></li><li><a href="./case-study.html">Case Study</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="./about.html">About</a></li><li><a href="./contact.html">Contact</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="./security.html">Security</a></li><li><a href="./privacy.html">Privacy</a></li><li><a href="./terms.html">Terms</a></li></ul></div>
+    <div class="copy">© 2026 Openleaf · Pricing page</div>
+  </footer>
+</main>
+<script src="./assets/site.js"></script>
+<script>
+(function(){
+  const mw=document.getElementById('mw');
+  const tariff=document.getElementById('tariff');
+  const out=document.getElementById('est-val');
+  function calc(){
+    const capacity=Number(mw.value||0);
+    const t=Number(tariff.value||0);
+    const base=capacity*1000*24*30*0.22;
+    const rec=base*0.11*0.25*t;
+    out.textContent=`Rs ${Math.round(rec).toLocaleString('en-IN')}`;
+  }
+  mw.addEventListener('input',calc);tariff.addEventListener('input',calc);calc();
+})();
+</script>
+</body>
+</html>
