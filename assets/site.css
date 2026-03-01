@@ -198,3 +198,69 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .footer ul{justify-items:center}
   .copy{text-align:center}
 }
+
+/* Final mobile polish: uncluttered header + side-by-side footer */
+@media (max-width:760px){
+  .top-nav{position:static}
+  .page-wrap{padding:0 14px}
+
+  .nav-inner{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto;
+    align-items:center;
+    gap:10px;
+    padding:12px 0;
+  }
+
+  .brand{min-width:0;gap:9px}
+  .brand-mark{width:36px;height:36px}
+  .brand-word{font-size:22px;line-height:1;white-space:nowrap}
+
+  .nav-cta{
+    grid-column:2;
+    justify-self:end;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:auto;
+    min-height:38px;
+    padding:8px 12px;
+    font-size:10px;
+    white-space:nowrap;
+    flex-shrink:0;
+  }
+
+  .nav-links{
+    grid-column:1 / -1;
+    width:100%;
+    display:flex;
+    flex-wrap:nowrap;
+    gap:7px;
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+    padding:2px 2px 4px;
+  }
+  .nav-links a{
+    flex:0 0 auto;
+    white-space:nowrap;
+    padding:8px 10px;
+    font-size:10px;
+  }
+
+  .footer{
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+    text-align:left;
+    justify-items:stretch;
+  }
+  .footer > div{width:auto}
+  .footer > div:first-child{grid-column:1 / -1}
+  .footer .brand{justify-content:flex-start}
+  .footer ul{justify-items:start}
+  .copy{text-align:left}
+}
+
+@media (max-width:420px){
+  .brand-word{font-size:20px}
+  .nav-cta{padding:8px 10px;font-size:9px}
+}
