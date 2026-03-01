@@ -360,3 +360,109 @@ body > *:not(.site-bg){position:relative;z-index:1}
 @media (prefers-reduced-motion:reduce){
   .site-bg-video{display:none}
 }
+
+/* FINAL hard fix: ensure bg video is visible */
+html,body{background:transparent !important}
+body{background:transparent !important}
+.site-bg{
+  position:fixed !important;
+  inset:0 !important;
+  z-index:0 !important;
+  pointer-events:none !important;
+  overflow:hidden !important;
+  background:
+    radial-gradient(circle at 15% 5%,rgba(111,162,122,.24),transparent 36%),
+    radial-gradient(circle at 88% 16%,rgba(154,202,164,.16),transparent 44%),
+    #08140d !important;
+}
+.site-bg-video{
+  position:absolute !important;
+  inset:0 !important;
+  width:100% !important;
+  height:100% !important;
+  object-fit:cover !important;
+  opacity:.42 !important;
+  filter:brightness(.62) contrast(1.08) saturate(1.12) !important;
+}
+.site-bg-overlay{
+  position:absolute !important;
+  inset:0 !important;
+  background:
+    linear-gradient(180deg,rgba(7,16,10,.22) 0%,rgba(7,16,10,.70) 62%,rgba(7,16,10,.88) 100%),
+    radial-gradient(circle at 82% 10%,rgba(154,202,164,.12),transparent 40%) !important;
+}
+body > *:not(.site-bg){position:relative !important;z-index:1 !important}
+
+/* FINAL hard fix: Book Demo must never cut */
+@media (max-width:760px){
+  .top-nav{position:static !important}
+  .top-nav .nav-inner{
+    display:flex !important;
+    flex-wrap:wrap !important;
+    align-items:center !important;
+    gap:8px !important;
+    padding:10px 0 !important;
+    height:auto !important;
+  }
+
+  .top-nav .brand{
+    min-width:0 !important;
+    max-width:calc(100% - 118px) !important;
+    gap:7px !important;
+    overflow:hidden !important;
+  }
+  .top-nav .brand-mark{width:30px !important;height:30px !important}
+  .top-nav .brand-word{
+    font-size:17px !important;
+    white-space:nowrap !important;
+    overflow:hidden !important;
+    text-overflow:ellipsis !important;
+  }
+
+  .top-nav .nav-cta{
+    margin-left:auto !important;
+    flex:0 0 auto !important;
+    min-width:96px !important;
+    height:34px !important;
+    padding:7px 10px !important;
+    font-size:9px !important;
+    letter-spacing:.04em !important;
+    white-space:nowrap !important;
+    border-radius:999px !important;
+    display:inline-flex !important;
+    align-items:center !important;
+    justify-content:center !important;
+    overflow:visible !important;
+  }
+
+  .top-nav .nav-links{
+    width:100% !important;
+    order:3 !important;
+    display:flex !important;
+    flex-wrap:nowrap !important;
+    overflow-x:auto !important;
+    -webkit-overflow-scrolling:touch !important;
+    gap:7px !important;
+    padding:2px 0 4px !important;
+  }
+  .top-nav .nav-links a{
+    flex:0 0 auto !important;
+    padding:8px 10px !important;
+    font-size:10px !important;
+  }
+}
+
+@media (max-width:420px){
+  .top-nav .brand{max-width:calc(100% - 108px) !important}
+  .top-nav .brand-word{font-size:15px !important}
+  .top-nav .nav-cta{min-width:88px !important;font-size:8px !important;padding:6px 8px !important}
+  .site-bg-video{opacity:.32 !important}
+}
+
+/* iPhone notch safe-area protection for header */
+@media (max-width:760px){
+  .top-nav .page-wrap{
+    padding-left:calc(14px + env(safe-area-inset-left)) !important;
+    padding-right:calc(14px + env(safe-area-inset-right)) !important;
+  }
+}
